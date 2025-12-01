@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "HP IONIC",
+    "description": "HP IONIC es la mas nueva version de los ordenadores gamer.",
+    "price": 1000,
+    "quantity": 50,
+    "createdAt": "2025-12-01T20:49:09.191Z"
+  },
+  {
+    "id": 2,
+    "name": "Iphone 17",
+    "description": "El ultimo modelo reciente de Apple. Configura a tu gusto",
+    "price": 500,
+    "quantity": 40,
+    "createdAt": "2025-12-01T20:49:42.802Z"
+  }
+]
