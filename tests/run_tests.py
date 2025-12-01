@@ -9,7 +9,6 @@ import os
 import json
 import time
 from datetime import datetime
-from htmlreport import TestHTMLReport
 from test_crud_selenium import CRUDAppTestCase, TestCRUDAppIntegration
 
 

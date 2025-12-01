@@ -1,15 +1,25 @@
-const JiraClient = require('jira.js').Client;
+const { createClient } = require('jira.js');
 require('dotenv').config();
 
-const jiraClient = new JiraClient({
-  host: process.env.JIRA_HOST,
-  authentication: {
-    basic: {
-      email: process.env.JIRA_EMAIL,
-      apiToken: process.env.JIRA_API_TOKEN,
-    },
-  },
-});
+let jiraClient = null;
+try {
+  if (process.env.JIRA_HOST && process.env.JIRA_EMAIL && process.env.JIRA_API_TOKEN) {
+    jiraClient = createClient({
+      host: process.env.JIRA_HOST,
+      authentication: {
+        basic: {
+          email: process.env.JIRA_EMAIL,
+          apiToken: process.env.JIRA_API_TOKEN,
+        },
+      },
+    });
+  } else {
+    console.warn('JiraIntegration: JIRA_HOST or credentials not set — Jira client disabled.');
+  }
+} catch (err) {
+  console.warn('JiraIntegration: failed to create Jira client — Jira disabled.', err && err.message ? err.message : err);
+  jiraClient = null;
+}
 
 class JiraIntegration {
   /**
@@ -17,6 +27,7 @@ class JiraIntegration {
    */
   static async createUserStory(summary, description, acceptanceCriteria) {
     try {
+      if (!jiraClient) throw new Error('Jira client not configured');
       const issue = await jiraClient.issues.createIssue({
         fields: {
           project: {
@@ -43,6 +54,7 @@ class JiraIntegration {
    */
   static async createTestCase(parentIssueKey, testCaseName, testSteps) {
     try {
+      if (!jiraClient) throw new Error('Jira client not configured');
       const subtask = await jiraClient.issues.createIssue({
         fields: {
           project: {
@@ -71,6 +83,7 @@ class JiraIntegration {
    */
   static async updateTestStatus(issueKey, status, comment) {
     try {
+      if (!jiraClient) throw new Error('Jira client not configured');
       await jiraClient.issues.transitionIssue({
         issueIdOrKey: issueKey,
         transition: {
@@ -99,6 +112,7 @@ class JiraIntegration {
    */
   static async createBugReport(summary, description, severity) {
     try {
+      if (!jiraClient) throw new Error('Jira client not configured');
       const bug = await jiraClient.issues.createIssue({
         fields: {
           project: {
@@ -127,6 +141,7 @@ class JiraIntegration {
    */
   static async getProjectIssues() {
     try {
+      if (!jiraClient) throw new Error('Jira client not configured');
       const issues = await jiraClient.issues.searchForIssuesUsingJQL({
         jql: `project = ${process.env.JIRA_PROJECT_KEY} AND type = Story ORDER BY created DESC`,
         maxResults: 50,
@@ -143,6 +158,7 @@ class JiraIntegration {
    */
   static async getIssue(issueKey) {
     try {
+      if (!jiraClient) throw new Error('Jira client not configured');
       const issue = await jiraClient.issues.getIssue({
         issueIdOrKey: issueKey,
       });
@@ -158,6 +174,7 @@ class JiraIntegration {
    */
   static async addAttachment(issueKey, filePath) {
     try {
+      if (!jiraClient) throw new Error('Jira client not configured');
       const attachment = await jiraClient.issues.addAttachment({
         issueIdOrKey: issueKey,
         file: filePath,

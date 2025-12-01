@@ -1,18 +1,138 @@
 [
   {
-    "id": 1,
-    "name": "HP IONIC",
-    "description": "HP IONIC es la mas nueva version de los ordenadores gamer.",
-    "price": 1000,
-    "quantity": 50,
-    "createdAt": "2025-12-01T20:49:09.191Z"
+    "id": 5,
+    "name": "Mouse Wireless",
+    "description": "Optical mouse",
+    "price": 29.99,
+    "quantity": 20,
+    "createdAt": "2025-12-01T23:40:57.421Z"
   },
   {
-    "id": 2,
-    "name": "Iphone 17",
-    "description": "El ultimo modelo reciente de Apple. Configura a tu gusto",
-    "price": 500,
-    "quantity": 40,
-    "createdAt": "2025-12-01T20:49:42.802Z"
+    "id": 6,
+    "name": "Old Product Name",
+    "description": "Old description",
+    "price": 50,
+    "quantity": 10,
+    "createdAt": "2025-12-01T23:41:03.073Z"
+  },
+  {
+    "id": 7,
+    "name": "Product",
+    "description": "Description",
+    "price": 50,
+    "quantity": 10,
+    "createdAt": "2025-12-01T23:41:08.167Z"
+  },
+  {
+    "id": 8,
+    "name": "Product to Delete",
+    "description": "Will be deleted",
+    "price": 99.99,
+    "quantity": 1,
+    "createdAt": "2025-12-01T23:41:14.273Z"
+  },
+  {
+    "id": 9,
+    "name": "Product Stay",
+    "description": "Will not be deleted",
+    "price": 49.99,
+    "quantity": 5,
+    "createdAt": "2025-12-01T23:41:19.989Z"
+  },
+  {
+    "id": 10,
+    "name": "Free Product",
+    "description": "Description",
+    "price": 0,
+    "quantity": 100,
+    "createdAt": "2025-12-01T23:41:27.058Z"
+  },
+  {
+    "id": 11,
+    "name": "Out of Stock",
+    "description": "No stock available",
+    "price": 29.99,
+    "quantity": 0,
+    "createdAt": "2025-12-01T23:41:29.551Z"
+  },
+  {
+    "id": 12,
+    "name": "Integration Test Product",
+    "description": "Full workflow test",
+    "price": 199.99,
+    "quantity": 15,
+    "createdAt": "2025-12-01T23:41:38.418Z"
+  },
+  {
+    "id": 13,
+    "name": "Laptop Dell XPS",
+    "description": "High-performance laptop",
+    "price": 999.99,
+    "quantity": 5,
+    "createdAt": "2025-12-01T23:46:09.274Z"
+  },
+  {
+    "id": 14,
+    "name": "Mouse Wireless",
+    "description": "Optical mouse",
+    "price": 29.99,
+    "quantity": 20,
+    "createdAt": "2025-12-01T23:46:17.749Z"
+  },
+  {
+    "id": 15,
+    "name": "Old Product Name",
+    "description": "Old description",
+    "price": 50,
+    "quantity": 10,
+    "createdAt": "2025-12-01T23:46:23.301Z"
+  },
+  {
+    "id": 16,
+    "name": "Product",
+    "description": "Description",
+    "price": 50,
+    "quantity": 10,
+    "createdAt": "2025-12-01T23:46:28.096Z"
+  },
+  {
+    "id": 17,
+    "name": "Product to Delete",
+    "description": "Will be deleted",
+    "price": 99.99,
+    "quantity": 1,
+    "createdAt": "2025-12-01T23:46:33.837Z"
+  },
+  {
+    "id": 18,
+    "name": "Product Stay",
+    "description": "Will not be deleted",
+    "price": 49.99,
+    "quantity": 5,
+    "createdAt": "2025-12-01T23:46:39.494Z"
+  },
+  {
+    "id": 19,
+    "name": "Free Product",
+    "description": "Description",
+    "price": 0,
+    "quantity": 100,
+    "createdAt": "2025-12-01T23:46:46.350Z"
+  },
+  {
+    "id": 20,
+    "name": "Out of Stock",
+    "description": "No stock available",
+    "price": 29.99,
+    "quantity": 0,
+    "createdAt": "2025-12-01T23:46:48.775Z"
+  },
+  {
+    "id": 21,
+    "name": "Integration Test Product",
+    "description": "Full workflow test",
+    "price": 199.99,
+    "quantity": 15,
+    "createdAt": "2025-12-01T23:46:59.074Z"
   }
 ]
